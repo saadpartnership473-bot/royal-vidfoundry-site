@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Royal VidFoundry">
+  <defs>
+    <linearGradient id="rv-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b3166"/><stop offset="1" stop-color="#0a1633"/></linearGradient>
+    <linearGradient id="rv-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8de85"/><stop offset="1" stop-color="#c8942a"/></linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="15" fill="url(#rv-bg)" stroke="#d9ab45" stroke-opacity=".55" stroke-width="1.5"/>
+  <path d="M14 45 L11 23 L22 32 L32 18 L42 32 L53 23 L50 45 Z" fill="url(#rv-gold)"/>
+  <rect x="14" y="46.5" width="36" height="5.5" rx="2" fill="url(#rv-gold)"/>
+  <circle cx="11" cy="21" r="2.4" fill="#f8de85"/><circle cx="32" cy="15.5" r="2.6" fill="#f8de85"/><circle cx="53" cy="21" r="2.4" fill="#f8de85"/>
+  <path d="M28 29 L28 41.5 L39 35.2 Z" fill="#0d1b3e" stroke="#0d1b3e" stroke-width="2" stroke-linejoin="round"/>
+</svg>
