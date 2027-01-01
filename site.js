@@ -49,7 +49,8 @@ document.querySelector("#draw-form")?.addEventListener("submit", e => {
   const f = new FormData(e.target);
   const name = f.get("name").trim(), email = f.get("email").trim(), ch = f.get("channel").trim();
   if (!name || !email) return;
-  const msg = `Hi Saad, I want to join the Royal VidFoundry lucky draw.\nName: ${name}\nEmail: ${email}\nChannel: ${ch || "-"}`;
+  if (Date.now() > new Date("2027-01-10T21:00:00+05:00")) { const o = document.querySelector("#draw-done"); o.hidden = false; o.textContent = "Entries closed on 10 January."; return; }
+  const msg = `Hi Saad, I want to join the Royal VidFoundry 10 January giveaway.\nName: ${name}\nEmail: ${email}\nChannel: ${ch || "-"}`;
   const out = document.querySelector("#draw-done");
   if (WHATSAPP) window.open(waUrl(msg), "_blank", "noopener");
   out.hidden = false;

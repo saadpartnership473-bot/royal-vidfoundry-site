@@ -191,3 +191,23 @@ label{font-size:13px;color:var(--muted);font-weight:600}
 .bar{height:8px;border-radius:9px;background:#ffffff10;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .2s linear}
 .ready{display:none;align-items:center;gap:10px;font-weight:700;color:#4ade80}.ready.in{display:flex}
 @media (max-width:900px){.demo{grid-template-columns:1fr}.demo-steps{grid-template-columns:repeat(5,1fr);border-right:0;border-bottom:1px solid var(--line);padding:10px}.ds{flex-direction:column;padding:8px;text-align:center;font-size:12px}.ds b{font-size:12px}.ds small{display:none}.clips{grid-template-columns:repeat(3,1fr)}}
+
+/* inside the app + giveaway */
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:44px}
+.gallery figure{min-width:0}.gallery img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:14px;border:1px solid var(--line)}
+.gallery figcaption{color:var(--muted);font-size:14px;margin-top:8px;text-align:center}
+.count.mini{display:inline-block;margin:0;font-variant-numeric:tabular-nums}
+.rules{padding-left:18px;display:grid;gap:4px}
+.draw>*,.split>*,.founder>*,.demo>*{min-width:0}
+@media (max-width:900px){.gallery{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){
+  .gallery{grid-template-columns:1fr}.wrap{padding:0 16px}section{padding:52px 0}
+  nav .wrap{gap:12px}.brand{font-size:16px}
+  .cta .btn{width:100%}
+  .draw{padding:18px}.count{gap:6px}.count div{min-width:0;flex:1;padding:10px 4px}.count b{font-size:22px}
+  .count.mini{display:inline}.offer{gap:6px;font-size:13px}
+  .founder blockquote{font-size:17px}.typed{font-size:17px}.demo-out{padding:16px}.ds b{font-size:10px}
+}
+.hero{position:relative;isolation:isolate}
+.shot img{height:auto;width:100%}
+.count.mini b{display:inline;font-size:inherit;color:var(--accent)}
